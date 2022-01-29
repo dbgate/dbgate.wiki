@@ -49,3 +49,6 @@ You could unisntall plugin from DbGate plugins widget. Or using following comman
 ```sh
 yarn plugout
 ```
+
+## Publish plugin
+Plugin is normal NPM package, you could publish it to NPM repository. After publishing, it will be available for all DbGate users in "Plugins" widget.
