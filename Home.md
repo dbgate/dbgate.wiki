@@ -1,5 +1,4 @@
-Welcome to the dbgate wiki!
-
+# DbGate documentation
 
 ### Checklist - what to check, when upgrading electron
 1. try linux snap, linux appimage, windows executable (after upgrading to electron 11.2.1, windows installer was broken)
