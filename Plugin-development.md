@@ -5,8 +5,8 @@ Now there are 3 types of plugins:
 - File format plugin
 - Database driver plugin
 
-## Creating plugin
-You need node.js installed. 
+## Install prerequisites
+You need [node.js](https://nodejs.org) installed. 
 
 Also you will need [Yeoman](https://yeoman.io/) and yeoman [DbGate plugin generator](https://www.npmjs.com/package/generator-dbgate):
 
@@ -15,4 +15,37 @@ npm install -g yo
 npm install -g generator-dbgate
 ```
 
+## Create theme plugin
+Theme plugin is the simplest variant, it contains only frontend part.
 
+Run following command in console:
+
+```sh
+yo dbgate
+```
+
+You have to answer 3 questions:
+- Plugin name, should start with dbgate-plugin-, eg. dbgate-plugin-mytheme
+- Plugin type, choose eg. "Light theme"
+- Package manager, choose npm or yarn, what you prefer. DbGate uses yarn.
+
+## Edit and test plugin
+Open some editor, recommended option is [Visual Studio Code](https://code.visualstudio.com/)  . 
+Theme plugin contains only one source file, src/index.js. You could modify theme colors, as you wish. Attribute themeName is name, which is shown in DbGate theme chooser.
+
+When you want to see your new theme, run this from console (from plugin directory):
+```sh
+yarn plugin
+```
+or if you use npm, than
+```sh
+npm run plugin
+```
+This commands installs your plugin in localy installed DbGate instance (or updates it, when you make changes). After DbGate restart, you should see new theme.  
+Restart is not neccessary, reload app (menu View/Reload) is enough to use new plugin version after running "yarn plugin"
+
+## Remove plugin
+You could unisntall plugin from DbGate plugins widget. Or using following command:
+```sh
+yarn plugout
+```
