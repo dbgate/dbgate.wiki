@@ -16,7 +16,8 @@ npm install -g generator-dbgate
 ```
 
 ## Create theme plugin
-Theme plugin is the simplest variant, it contains only frontend part.
+Theme plugin is the simplest variant, it contains only frontend part.  
+Note: theme plugins are supported from version 4.6.1-beta.1.
 
 Run following command in console:
 
