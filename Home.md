@@ -8,7 +8,7 @@ Windows supports msi installer and portable ZIP installation. Autoupdater is sup
 Linux supports snap packages and AppImage distribution. Both supports autoupdate (SNAP supports it natively)
 
 ### Mac
-For Mac, D<G installer is available. You must manually confirm validity, as Mac package is not signed.
+For Mac, DMG installer is available. You must manually confirm validity, as Mac package is not signed.
 
 ### Docker 
 Follow instucions on [docker hub](https://hub.docker.com/r/dbgate/dbgate)
