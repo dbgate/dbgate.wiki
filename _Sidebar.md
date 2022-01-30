@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Export & Import]]
+- [[Archives]]
 - [[Installation]]
 - [[Plugin development]]
 - [[Internals]]
