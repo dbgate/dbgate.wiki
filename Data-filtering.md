@@ -14,5 +14,56 @@ Data filters can used in many places in DbGate, but the most common place is fil
 ## Filter expressions
 Expression syntax depends on column data type
 
+### Common filters (for all data types)
+- NULL - column value is null
+- NOT NULL - column value is not null
+
 ### Text filters
-- text - searches substring. Could be in 'single quotes' or "double quotes"
+- text - column value contains _text_. Could be in 'single quotes' or "double quotes"
+- +text - column value contains _text_ (the same os line above)
+- ^text - column value starts with _text_
+- $text - column value ends with _text_
+- !+text - column value doesn't contain _text_ (the same os line above)
+- !^text - column value doesn't start with _text_
+- !$text - column value doesn't end with _text_
+- EMPTY - column value doesn't contain non whitespace character
+- NOT EMPTY - column value contains non whitespace character
+
+### Number filters
+- number - columns value equals to number
+- =number - columns value equals to number
+- !=number - columns value doesn't equeal to number
+- <>number - columns value doesn't equeal to number
+- <number - columns value is less than number
+- >number - columns value is greater than number
+- <=number - columns value is less or equal than number
+- >=number - columns value is greater or equal than number
+
+### Datetime filters
+- 2021 - year of column value
+- 2021-02 - year, month of column value
+- 2021-02-15 - year, month, day of column value
+- 2021-02-15 23:15 - year, month, day, hour, minute of column value
+- 2021-02-15 23:15:51 - year, month, day, hour, minute, second of column value
+- Relative filters to current data
+  - YESTERDAY
+  - TODAY
+  - TOMORROW
+  - LAST WEEK
+  - THIS WEEK
+  - NEXT WEEK
+  - LAST MONTH
+  - THIS MONTH
+  - NEXT MONTH
+  - LAST YEAR
+  - THIS YEAR
+  - NEXT YEAR
+
+### Logical (boolean) filters
+- TRUE, true, 1 - column value is true/1
+- FALSE, false, 0 - column value is false/0
+
+### Combinarions of filters
+Filter can be combined together. Space is interpreted as AND operator, comma as OR operator. AND has higher priority than OR.
+
+### Examples
