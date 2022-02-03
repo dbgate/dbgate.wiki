@@ -14,6 +14,9 @@ This window is main place when export/import jobs are defined. It can be opened 
 7. Output files. Export files are generated into temporary folder, you can save exported files to your preffered location. This menu differs slightly for web version.
 8. Message log of export/import process 
 
+## Quick export
+Sometimes, described window is unnecessarily complex. If you want export table/query result/anything into single file, without configuring any options, there is command "Quick export" in context menu. You choose only format and than output file. Also no intermediate folder is used, data are exported directly to output file. This option is available only for classic (electron) app, not for web app.
+
 ## Import / export scripts
 All import/export jobs in DbGate are at first transpiled into scripts. Follows example of exporting SQLite table into CSV.
 
