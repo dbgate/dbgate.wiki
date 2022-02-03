@@ -14,6 +14,16 @@ Data filters can used in many places in DbGate, but the most common place is fil
 ## Filter expressions
 Expression syntax depends on column data type
 
+### Examples
+| Column type | Filter expression |  Description |
+|----------|-------------|------|
+| string | canada | column value contains text "canada" |
+| string | canada, usa | column value contains text "canada" or "usa" |
+| string | canada lake | column value contains text "canada" and "lake" |
+| number | >10 | column value is great than 10 |
+| number | >=5 <=10 | column value is between 5 and 10 |
+| number | 1,2,3 | column value is 1 or 2 or 3 |
+
 ### Common filters (for all data types)
 - NULL - column value is null
 - NOT NULL - column value is not null
@@ -66,13 +76,3 @@ Text compare is case insensitive.
 
 ### Combinarions of filters
 Filter can be combined together. Space is interpreted as AND operator, comma as OR operator. AND has higher priority than OR.
-
-### Examples
-| Column type | Filter expression |  Description |
-|----------|-------------|------|
-| string | canada | column value contains text "canada" |
-| string | canada, usa | column value contains text "canada" or "usa" |
-| string | canada lake | column value contains text "canada" and "lake" |
-| number | >10 | column value is great than 10 |
-| number | >=5 <=10 | column value is between 5 and 10 |
-| number | 1,2,3 | column value is 1 or 2 or 3 |
