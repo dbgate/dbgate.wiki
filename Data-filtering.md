@@ -19,6 +19,7 @@ Expression syntax depends on column data type
 - NOT NULL - column value is not null
 
 ### Text filters
+Text compare is case insensitive.
 - text - column value contains _text_. Could be in 'single quotes' or "double quotes"
 - +text - column value contains _text_ (the same os line above)
 - ^text - column value starts with _text_
@@ -67,3 +68,11 @@ Expression syntax depends on column data type
 Filter can be combined together. Space is interpreted as AND operator, comma as OR operator. AND has higher priority than OR.
 
 ### Examples
+| Column type | Filter expression |  Description |
+|----------|-------------|------|
+| string | canada | column value contains text "canada" |
+| string | canada, usa | column value contains text "canada" or "usa" |
+| string | canada lake | column value contains text "canada" and "lake" |
+| number | >10 | column value is great than 10 |
+| number | >=5 <=10 | column value is between 5 and 10 |
+| number | 1,2,3 | column value is 1 or 2 or 3 |
