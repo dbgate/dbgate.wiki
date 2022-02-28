@@ -1,7 +1,0 @@
-- [[Home]]
-- [[Data filtering]]
-- [[Export & Import]]
-- [[Archives]]
-- [[Installation]]
-- [[Plugin development]]
-- [[Internals]]
