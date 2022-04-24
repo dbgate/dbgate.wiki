@@ -17,3 +17,9 @@ Some dbgate packages can be used also without DbGate. You can find them on [NPM 
 * [web](https://github.com/dbgate/dbgate/tree/master/packages/web) - frontend in Svelte (JavaScript)
 * [tools](https://github.com/dbgate/dbgate/tree/master/packages/tools) - various tools
 
+## How to genetate icon
+Icon source is stored as SVG in repo root (icon.svg)
+* Ensure, that width and height of SVG are 1024
+* https://svgtopng.com/ - convert to PNG
+* https://appicon.co/ - generate smaller versions
+* https://convertico.com/ - create ICO from png
