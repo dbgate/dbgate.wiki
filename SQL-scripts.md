@@ -81,6 +81,8 @@ order by relkind desc, relname desc;
 
 ## Heap stats
 
+- postgresql
+
 ```sql
 SELECT
 SUM(heap_blks_read) AS heap_read,
