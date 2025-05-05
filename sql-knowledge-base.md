@@ -1,6 +1,4 @@
-## Databases sizes
-
-- postgresql
+## Databases sizes (postgresql)
 
 Without system databases
 
@@ -13,10 +11,8 @@ where datname not in ('postgres','template0','template1')
 order by pg_database_size(datname) desc;
 ```
 
-## Table sizes
+## Table sizes (postgresql)
 Shows total, toast and indexes sizes. After big changes remember to `vacuum full;`
-
-- postgresql
 
 ```sql
 WITH RECURSIVE pg_inherit(inhrelid, inhparent) AS
@@ -62,10 +58,8 @@ SELECT TABLE_NAME
 ORDER BY total_bytes DESC;
 ```
 
-## All elements sizes
+## All elements sizes (postgresql)
 Tables, indexes, views, sequences,...  in a simple list
-
-- postgresql
 
 ```sql
 select
@@ -79,9 +73,7 @@ where pg_catalog.pg_namespace.nspname not in ('pg_catalog','pg_toast','informati
 order by relkind desc, relname desc;
 ```
 
-## Heap stats
-
-- postgresql
+## Heap stats (postgresql)
 
 ```sql
 SELECT
@@ -91,9 +83,7 @@ SUM(heap_blks_hit) AS heap_hit,
 FROM pg_statio_user_tables;
 ```
 
-## Table index stats
-
-- postgresql
+## Table index stats (postgresql)
 
 ```sql
 SELECT
@@ -104,10 +94,8 @@ FROM pg_stat_user_tables
 ORDER BY n_live_tup DESC;
 ```
 
-## Index usage stats
+## Index usage stats (postgresql)
 Indexes with `idx_* = 0` may be useless
-
-- postgresql
 
 ```sql
 SELECT
@@ -122,9 +110,7 @@ WHERE schemaname = 'public'
 ORDER BY idx_scan DESC;
 ```
 
-## Running queries
-
-- postgresql
+## Running queries (postgresql)
 
 ```sql
 SELECT pid, age(clock_timestamp(), query_start), datname, usename, query, state
