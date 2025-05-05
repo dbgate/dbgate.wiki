@@ -1,5 +1,5 @@
-## DbGate documentation was moved
-DbGate documentation has moved to [dbgate.org/docs](https://dbgate.org/docs)
+## DbGate documentation
+DbGate documentation has moved to [docs.dbgate.io](https://docs.dbgate.io)
 
 ## Checklist - what to check, when upgrading electron
 1. try linux snap, linux appimage, windows executable (after upgrading to electron 11.2.1, windows installer was broken)
