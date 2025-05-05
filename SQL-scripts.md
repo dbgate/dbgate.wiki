@@ -1,4 +1,7 @@
 ## Databases sizes
+
+- postgresql
+
 Without system databases
 
 ```sql
