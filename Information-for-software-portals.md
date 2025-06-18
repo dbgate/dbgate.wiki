@@ -2,7 +2,8 @@
 - Screenshot1 - dark: https://media.dbgate.io/img/common-data-browser-dark.png
 - Screenshot1 - light: https://media.dbgate.io/img/common-data-browser-light.png
 - More screenhots: https://media.dbgate.io/
-- Icon: https://github.com/dbgate/dbgate/blob/master/app/icons/512x512.png
+
+![icon512](https://github.com/user-attachments/assets/57b47c43-c709-4c7d-ada2-b353cb851bee)
 
 DbGate is open source database manager for Linux, Windows and MacOS, runs also in web browser.
 
