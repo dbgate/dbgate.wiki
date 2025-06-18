@@ -3,8 +3,7 @@
 - Screenshot1 - light: https://media.dbgate.io/img/common-data-browser-light.png
 - More screenhots: https://media.dbgate.io/
 
-![icon512](https://github.com/user-attachments/assets/57b47c43-c709-4c7d-ada2-b353cb851bee)
-
+## Description 1
 DbGate is open source database manager for Linux, Windows and MacOS, runs also in web browser.
 
 Supports following databases:
@@ -41,6 +40,9 @@ Main features:
 * Public knowledge base - collection of specialized SQL scripts
 
 DbGate is backed by czech software company, Sprinx Systems a.s.
+
+## Icon
+![icon512](https://github.com/user-attachments/assets/57b47c43-c709-4c7d-ada2-b353cb851bee)
 
 ## Logos
 ### Black
