@@ -36,5 +36,7 @@ Main features:
 * Import, export from/to CSV, Excel, JSON, NDJSON
 * Create charts from query results
 * Redis tree view, generate script from keys, run Redis script
+* DbGate Cloud - online storage for connections and SQL scripts
+* Public knowledge base - collection of specialized SQL scripts
 
 DbGate is backed by czech software company, Sprinx Systems a.s.
