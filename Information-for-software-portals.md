@@ -41,7 +41,7 @@ Main features:
 
 DbGate is backed by czech software company, Sprinx Systems a.s.
 
-Logos:
+## Logos
 ![WEBOGO-B-300](https://github.com/user-attachments/assets/5621e0f6-ed3f-4b86-a6a3-bf690f7d5758)
 ![WEBOGO-B-500](https://github.com/user-attachments/assets/65bb580c-e62e-4a84-80f1-87c4013ab92b)
 ![WEBOGO-O-300](https://github.com/user-attachments/assets/e3460e8a-bdbf-4f90-abc4-f225427122da)
