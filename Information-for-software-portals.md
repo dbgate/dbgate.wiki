@@ -54,7 +54,6 @@ Quite new feature is DbGate Cloud - online storage for connections and SQL scrip
 
 ## Icon
 ![icon512](img/icon-512.png)
-![icon512](https://github.com/user-attachments/assets/57b47c43-c709-4c7d-ada2-b353cb851bee)
 
 ## Logos
 ### Black
