@@ -57,11 +57,11 @@ Quite new feature is DbGate Cloud - online storage for connections and SQL scrip
 
 ## Logos
 ### Black
-![WEBOGO-B-300](https://github.com/user-attachments/assets/5621e0f6-ed3f-4b86-a6a3-bf690f7d5758)
-![WEBOGO-B-500](https://github.com/user-attachments/assets/65bb580c-e62e-4a84-80f1-87c4013ab92b)
+![WEBOGO-B-300](img/WEBOGO-B-300.png)
+![WEBOGO-B-500](img/WEBOGO-B-500.png)
 ### Blue
-![WEBOGO-O-300](https://github.com/user-attachments/assets/e3460e8a-bdbf-4f90-abc4-f225427122da)
-![WEBOGO-O-500](https://github.com/user-attachments/assets/d74cc06f-6151-461b-a594-061e8cb0ffb2)
+![WEBOGO-O-300](img/WEBOGO-O-300.png)
+![WEBOGO-O-500](img/WEBOGO-O-500.png)
 ### White
-![WEBOGO-W-300](https://github.com/user-attachments/assets/6046edcc-74df-4c75-b542-072ff02bbc53)
-![WEBOGO-W-500](https://github.com/user-attachments/assets/4d99ee1a-cccd-44c3-9cde-2c3785d1203f)
+![WEBOGO-W-300](img/WEBOGO-W-300.png)
+![WEBOGO-W-500](img/WEBOGO-W-500.png)
