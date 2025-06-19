@@ -53,6 +53,7 @@ Database compare tool is very fast, as it uses already cached DB models. You cou
 Quite new feature is DbGate Cloud - online storage for connections and SQL scripts. You could also share folders with connections with others, with role-base permission access. Useful is also knowledge base - collection of SQL scripts solving typical database tasks for specific databases.
 
 ## Icon
+![icon512](img/icon-512.png)
 ![icon512](https://github.com/user-attachments/assets/57b47c43-c709-4c7d-ada2-b353cb851bee)
 
 ## Logos
